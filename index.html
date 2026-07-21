@@ -1,0 +1,451 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>فَكّة كار</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700;800&display=swap" rel="stylesheet">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"/>
+
+<link rel="stylesheet" href="styles.css">
+
+</head>
+
+<body>
+
+<div class="background-glow"></div>
+
+<main class="container">
+
+<!-- ================= HERO ================= -->
+
+<section class="hero">
+
+<div class="hero-logo">
+
+<i class="fa-solid fa-car-side"></i>
+
+</div>
+
+<h1>
+
+فَكّة كار
+
+</h1>
+
+<p>
+
+إذا كانت هذه السيارة تعيق الطريق يمكنك التواصل مع مالكها مباشرة بطريقة سهلة وآمنة.
+
+</p>
+
+<div class="hero-badges">
+
+<span>
+
+<i class="fa-solid fa-shield-halved"></i>
+
+آمن
+
+</span>
+
+<span>
+
+<i class="fa-solid fa-bolt"></i>
+
+سريع
+
+</span>
+
+<span>
+
+<i class="fa-solid fa-mobile-screen-button"></i>
+
+بدون تطبيق
+
+</span>
+
+</div>
+
+</section>
+
+<!-- ================= CAR CARD ================= -->
+
+<section class="car-card">
+
+<div class="status-box">
+
+<span class="status-dot"></span>
+
+<span id="statusText">
+
+السيارة متوقفة بالطريق
+
+</span>
+
+</div>
+
+<div class="car-image">
+
+<img
+id="carImage"
+src=""
+alt="Car Image">
+
+<div
+id="carPlaceholder"
+class="car-placeholder">
+
+<i class="fa-solid fa-car"></i>
+
+</div>
+
+</div>
+
+<div class="car-content">
+
+<h2 id="carTitle">
+
+اسم السيارة
+
+</h2>
+
+<div class="car-meta">
+
+<div class="meta-box">
+
+<i class="fa-regular fa-calendar"></i>
+
+<span id="carYear">
+
+2025
+
+</span>
+
+</div>
+
+<div class="meta-box">
+
+<i class="fa-solid fa-palette"></i>
+
+<span id="carColor">
+
+أبيض
+
+</span>
+
+</div>
+
+<div class="meta-box">
+
+<i class="fa-solid fa-id-card"></i>
+
+<span id="carPlate">
+
+A B C 1234
+
+</span>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+<!-- ================= OWNER ================= -->
+
+<section class="owner-card">
+
+<div class="owner-avatar">
+
+<i class="fa-solid fa-user"></i>
+
+</div>
+
+<div class="owner-info">
+
+<small>
+
+مالك السيارة
+
+</small>
+
+<h3 id="ownerName">
+
+اسم المالك
+
+</h3>
+
+<p id="ownerUsername">
+
+@username
+
+</p>
+
+</div>
+
+</section>
+
+<!-- ================= CONTACT ================= -->
+
+<section class="contact-card">
+
+<h2>
+
+تواصل مع المالك
+
+</h2>
+
+<p>
+
+اختر وسيلة التواصل المناسبة.
+
+</p>
+
+<div class="contact-grid">
+
+<a
+id="whatsappBtn"
+class="contact-btn whatsapp"
+href="#"
+target="_blank">
+
+<i class="fa-brands fa-whatsapp"></i>
+
+<span>
+
+واتساب
+
+</span>
+
+</a>
+
+<a
+id="snapchatBtn"
+class="contact-btn snapchat"
+href="#"
+target="_blank">
+
+<i class="fa-brands fa-snapchat"></i>
+
+<span>
+
+سناب شات
+
+</span>
+
+</a>
+
+<a
+id="phoneBtn"
+class="contact-btn phone"
+href="#">
+
+<i class="fa-solid fa-phone"></i>
+
+<span>
+
+اتصال
+
+</span>
+
+</a>
+
+</div>
+
+</section>
+
+<!-- ================= VEHICLE INFO ================= -->
+
+<section class="info-card">
+
+<h2>
+
+معلومات السيارة
+
+</h2>
+
+<div class="info-grid">
+
+<div class="info-item">
+
+<span>
+
+الماركة
+
+</span>
+
+<strong id="infoBrand">
+
+Toyota
+
+</strong>
+
+</div>
+
+<div class="info-item">
+
+<span>
+
+الموديل
+
+</span>
+
+<strong id="infoModel">
+
+Supra
+
+</strong>
+
+</div>
+
+<div class="info-item">
+
+<span>
+
+السنة
+
+</span>
+
+<strong id="infoYear">
+
+2025
+
+</strong>
+
+</div>
+
+<div class="info-item">
+
+<span>
+
+اللون
+
+</span>
+
+<strong id="infoColor">
+
+أبيض
+
+</strong>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ================= FOOTER ================= -->
+
+<<footer class="footer">
+
+<div class="brand-card">
+
+<div class="brand-title">
+
+<h2>فَكّة كار</h2>
+
+<span>FAKKA CAR</span>
+
+<p>صُممت لتسهيل حياتك.</p>
+
+</div>
+
+<div class="socials">
+
+<a href="https://tiktok.com/@fakkacar0" target="_blank">
+<i class="fa-brands fa-tiktok"></i>
+</a>
+
+<a href="https://instagram.com/fakkacar0" target="_blank">
+<i class="fa-brands fa-instagram"></i>
+</a>
+
+<a href="https://x.com/fakkacar0" target="_blank">
+<i class="fa-brands fa-x-twitter"></i>
+</a>
+
+</div>
+
+<div class="brand-info">
+
+<div>
+
+<i class="fa-solid fa-shield-halved"></i>
+
+<span>خصوصيتك وبياناتك محفوظة</span>
+
+</div>
+
+<div>
+
+<i class="fa-solid fa-lock"></i>
+
+<span>لا تتم مشاركة بياناتك مع أي طرف ثالث</span>
+
+</div>
+
+<div>
+
+<i class="fa-solid fa-circle-check"></i>
+
+<span>تواصل مباشر وآمن مع مالك السيارة</span>
+
+</div>
+
+<div>
+
+<i class="fa-solid fa-flag"></i>
+
+<span>خدمة مطورة في المملكة العربية السعودية 🇸🇦</span>
+
+</div>
+
+</div>
+
+<<a
+class="website-btn"
+href="https://wa.me/966594300414?text=السلام%20عليكم،%20أعجبتني%20فكرة%20فَكّة%20كار%20وأرغب%20بمعرفة%20المزيد%20عن%20المنتج."
+target="_blank">
+
+<i class="fa-brands fa-whatsapp"></i>
+
+هل أعجبتك فكرة فَكّة كار؟
+
+</a>
+
+<p class="feedback-text">
+
+رأيك يهمنا وسيساعدنا في تطوير الخدمة وتطوير المنتج.
+
+</p>
+
+<p class="copyright">
+
+© 2026 جميع الحقوق محفوظة
+
+</p>
+
+</div>
+
+</footer>er>
+
+</main>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
